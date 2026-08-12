@@ -19,6 +19,9 @@ Thumbs.db
 # design reference screenshots of a third-party site — kept local, not published
 references/
 
+# firebase deploy cache
+.firebase/
+
 # env
 .env
 .env.local
