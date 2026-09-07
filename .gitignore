@@ -4,6 +4,7 @@ node_modules/
 # build output
 dist/
 dist-ssr/
+.vite/
 
 # logs
 *.log
@@ -12,9 +13,11 @@ npm-debug.log*
 # editor / OS
 .DS_Store
 Thumbs.db
+Desktop.ini
 .vscode/*
 !.vscode/extensions.json
 .idea/
+.claude/settings.local.json
 
 # design reference screenshots of a third-party site — kept local, not published
 references/
@@ -22,7 +25,14 @@ references/
 # firebase deploy cache
 .firebase/
 
-# env
-.env
-.env.local
-.env.*.local
+# secrets — this repo is public, so deny by default and allow the template back
+.env*
+!.env.example
+.runtimeconfig.json
+*.pem
+*.key
+*-adminsdk-*.json
+serviceAccountKey.json
+
+# local archives
+*.zip
