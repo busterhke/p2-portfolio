@@ -393,7 +393,7 @@ function Hero() {
     <header className="hero" id="top">
       <div className="wrap">
         <span className="badge">
-          <i />
+          <i aria-hidden="true" />
           구매 12년 × 데이터 분석 — 단가 DB를 직접 만드는 구매담당자
         </span>
 
@@ -454,7 +454,7 @@ function Capability() {
         <div className="grid grid--3">
           {CAPABILITIES.map((c) => (
             <div className="card reveal" key={c.title}>
-              <span className="ico">{c.ico}</span>
+              <span className="ico" aria-hidden="true">{c.ico}</span>
               <h3>{c.title}</h3>
               <p>{c.desc}</p>
             </div>
@@ -510,9 +510,9 @@ function Process() {
 
         <div className="terminal reveal">
           <div className="terminal-bar">
-            <i className="r" />
-            <i className="y" />
-            <i className="g" />
+            <i className="r" aria-hidden="true" />
+            <i className="y" aria-hidden="true" />
+            <i className="g" aria-hidden="true" />
             <span>procurement-pipeline — 2026 Q3</span>
           </div>
           <div className="terminal-body">
@@ -534,7 +534,7 @@ function Process() {
         <div className="grid grid--4">
           {PROCESS_METRICS.map((m) => (
             <div className="card card--metric reveal" key={m.lbl}>
-              <span className="ico">{m.ico}</span>
+              <span className="ico" aria-hidden="true">{m.ico}</span>
               <div className="num">{m.num}</div>
               <div className="lbl">{m.lbl}</div>
             </div>
@@ -632,7 +632,7 @@ function Skills() {
         <div className="grid grid--4">
           {CERTS.map((c) => (
             <div className="card card--metric reveal" key={c.title}>
-              <span className="ico">{c.ico}</span>
+              <span className="ico" aria-hidden="true">{c.ico}</span>
               <div className="num" style={{ fontSize: 17 }}>
                 {c.title}
               </div>
@@ -680,18 +680,22 @@ export default function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main">
+        본문으로 건너뛰기
+      </a>
       <Nav />
-      <Hero />
-      <Capability />
-      <Projects />
-      <Process />
-      <Career />
-      <Skills />
-      <Contact />
+      <main id="main">
+        <Hero />
+        <Capability />
+        <Projects />
+        <Process />
+        <Career />
+        <Skills />
+        <Contact />
+      </main>
       <footer className="footer">
         <div className="wrap">
-          © 2026 한강은 · 사업관리 / 외주구매 포트폴리오 · 게재된 수치는 예시
-          데이터입니다
+          © 2026 한강은 · 사업관리 / 외주구매 포트폴리오
         </div>
       </footer>
     </>
